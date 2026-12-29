@@ -2,11 +2,11 @@
 
 # Skrypt VPN klienta WireGuard - adres klienta: 10.0.0.3/32
 
-# 🔐 Prywatny klucz klienta (zgodny z publicznym SCwTTn/3+JEVJHQRZgjyzzY7qzKTfG6FTfceqORNzTA=)
-CLIENT_PRIVATE_KEY="sGnJ7ktdJRQ1q3lyJUi4McnBUPo4SCgHtwIEk5mP1mI="
+# 🔐 Prywatny klucz klienta (wygeneruj: wg genkey)
+CLIENT_PRIVATE_KEY="WPISZ_KLUCZ_PRYWATNY_KLIENTA"
 
 # 🌐 Dane serwera
-SERVER_IP=207.154.238.77   # przykład: 203.0.113.55
+SERVER_IP="WPISZ_ADRES_SERWERA"   # przykład: 203.0.113.55
 SERVER_PORT=51820
 SERVER_PUBLIC_KEY="sfjKT3behAhwFqpuDhTrL4nUH0CnigD/qjKXjXavJQk="
 
